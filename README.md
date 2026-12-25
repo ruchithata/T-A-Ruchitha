@@ -4,6 +4,8 @@ Personal developer portfolio for **T A Ruchitha**, BCA Honours (Software Product
 
 Built with React, Vite, Lucide icons, and plain CSS.
 
+Live - https://t-a-ruchitha.vercel.app/
+
 ## Sections
 
 - **Hero** — Introduction, quick actions, and social links
